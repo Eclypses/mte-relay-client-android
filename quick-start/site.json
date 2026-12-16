@@ -1,0 +1,8 @@
+{
+  "site": "relay.eclypses.com",
+  "page": "docs/mte-relay-server/client-libraries/android.md",
+  "version_file": "relay/build.gradle",
+  "version_pattern": "ext.relayVersion = '([^']+)'",
+  "version_token": "%%V5_JAVA_CLIENT%%",
+  "skill": "static/skills/integrate-mte-relay-mobile/references/android.md"
+}
